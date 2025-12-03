@@ -2,6 +2,10 @@
 
 Um sistema CRUD CLI simples em Python para gerenciamento de campi e cursos de uma universidade, executado via terminal (CLI).
 
+## Análise de IA
+
+após um prompt para realizar a análise do repositório para checagem se os conceitos de herança estão sendo aplicados corretamente, a IA retornou um feedback positivo.
+
 ## Estrutura de Arquivos
 
 O projeto é composto pelos seguintes arquivos::
